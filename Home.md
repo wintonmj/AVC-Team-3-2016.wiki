@@ -1,5 +1,8 @@
 Welcome to the AVC-Team-3-2016 wiki!
 
+AVC Report Guidelines: http://ecs.victoria.ac.nz/foswiki/pub/Courses/ENGR101_2016T1/Assignments/AVC.pdf
+Report template: https://github.com/kaiwhata/ENGR101-2016/wiki/Report-Writing-guide
+
 Weekly Progress in a bit more detail:   
 
 AVC week 1-
