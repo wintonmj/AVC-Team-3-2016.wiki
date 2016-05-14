@@ -17,3 +17,8 @@ We were able to test the gate opening and worked but or derivative code did not 
 We tried to sort out the derivative of the code as it was not working. Chris was the only one left in the lab as Michael and I had other commitments, he managed to get the robot following the line using the derivative PID system!
 *changed speed of robot to 95 instead of 40, it now runs a lot faster.
 
+###AVC Week 4-
+This week was quite difficult all round. We found that with having the comp102 test the same day as our lab really seemed to put pressure on the group. The software team managed to tweak out some errors in the code, but are having trouble with implementing the next section. The hardware team have been looking through the CAD design and managed to get measurements and start to work on the design. As we were never taught CAD they were learning from scratch. We managed to agree on the type of IR sensors(analog), and where to place them on the AV.  
+
+
+
