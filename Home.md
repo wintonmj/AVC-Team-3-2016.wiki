@@ -21,7 +21,10 @@ We tried to sort out the derivative of the code as it was not working. Chris was
 This week was quite difficult all round. We found that with having the comp102 test the same day as our lab really seemed to put pressure on the group. The software team managed to tweak out some errors in the code, but are having trouble with implementing the next section. The hardware team have been looking through the CAD design and managed to get measurements and start to work on the design. As we were never taught CAD they were learning from scratch. We managed to agree on the type of IR sensors(analog), and where to place them on the AV. 
 
 ###AVC Week 5-
-This week was managed to create the wheel component (we brought back using the wheel), and have that connected to the bot. The bot was quite wide, meaning in theory it would be to wide to turn and correct itself in the wall maze. Therefore we made the bot higher rather than wider, to run easier around tight corners. We had a bit of trouble with printing our CAD designs. Therefore couldnt attach them to the bot. The software was needing debugging and we finally got the quadrant 3 code to work. Leaving us with trying to sort out quadrant 4 and putting the sensors on the bot. This is next weeks job.  
+This week was managed to create the wheel component (we brought back using the wheel), and have that connected to the bot. The bot was quite wide, meaning in theory it would be to wide to turn and correct itself in the wall maze. Therefore we made the bot higher rather than wider, to run easier around tight corners. We had a bit of trouble with printing our CAD designs. Therefore couldnt attach them to the bot. The software was needing debugging and we finally got the quadrant 3 code to work. Leaving us with trying to sort out quadrant 4 and putting the sensors on the bot. This is next weeks job.
+
+###AVC Week 6-
+This week we managed to attach most of our CAD printing to the bot and have the IR sensors attached ready for the code. The code started off being a little buggy as it was not picking up the right values for the right sensors. Once fixing this problem and adjusting little bits in the code we were able to make the bot work through all 4 quadrants.   
 
 
 
