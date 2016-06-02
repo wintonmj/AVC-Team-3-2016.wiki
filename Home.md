@@ -27,7 +27,7 @@ This week was managed to create the wheel component (we brought back using the w
 This week we managed to attach most of our CAD printing to the bot and have the IR sensors attached ready for the code. The code started off being a little buggy as it was not picking up the right values for the right sensors. Once fixing this problem and adjusting little bits in the code we were able to make the bot work through all 4 quadrants.   
 
 ###AVC Week 7-
-This week was test week and even though we had already had a pre test that got a 100% we still had to preform again on the day (If we did worse it wouldnt affect our grade). We managed to make it to quadrant 3 on the maze. We were all a bit unsre as to why this occurred. Maybe something to do with the camera angle, lighting or battery life? Also got tested on design: -2/0. With the lowest mark possible of -20/0. Marks taken off for sustainability.   
+This week was test week and even though we had already had a pre test that got a 100% we still had to preform again on the day (If we did worse it wouldnt affect our grade). We managed to make it to quadrant 3 on the maze. We were all a bit unsure as to why this occurred. Maybe something to do with the camera angle, lighting or battery life? Also got tested on design: -2/0. With the lowest mark possible of -20/0. Marks taken off for sustainability.   
 
 
 
