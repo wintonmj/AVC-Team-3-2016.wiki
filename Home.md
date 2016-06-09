@@ -4,6 +4,8 @@ AVC Report Guidelines: http://ecs.victoria.ac.nz/foswiki/pub/Courses/ENGR101_201
 
 Report template: https://github.com/kaiwhata/ENGR101-2016/wiki/Report-Writing-guide
 
+Money Spent: $75 (3 anolog IR sensors)
+
 Weekly Progress in a bit more detail:   
 
 ###AVC week 1-
